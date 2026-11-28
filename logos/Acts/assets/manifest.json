@@ -22,6 +22,29 @@
   },
   "entries": [
     {
+      "date": "2026-11-28",
+      "displayDate": {
+        "en": "November 28, 2026",
+        "zh": "2026年11月28日",
+        "ko": "2026년 11월 28일"
+      },
+      "title": {
+        "en": "Acts 16:1–15 — Timothy, the Spirit's Redirection to Macedonia, and Lydia's Conversion",
+        "zh": "使徒行传 16:1-15 — 提摩太、圣灵改变行程前往马其顿，以及吕底亚归主",
+        "ko": "사도행전 16:1-15 — 디모데, 성령의 인도로 마게도냐로, 그리고 루디아의 회심"
+      },
+      "excerpt": {
+        "en": "Paul circumcises Timothy, the Spirit closes Asia and Bithynia and opens Macedonia, and Lydia's heart is opened in Philippi. Includes a map of the second journey.",
+        "zh": "保罗为提摩太行割礼，圣灵封闭亚细亚和庇推尼、开启马其顿，吕底亚在腓立比被主开导心窍。附第二次宣教旅程地图。",
+        "ko": "바울은 디모데에게 할례를 행하고, 성령은 아시아와 비두니아를 막고 마게도냐를 여시며, 빌립보에서 루디아의 마음이 열린다. 두 번째 선교 여행 지도 포함."
+      },
+      "files": {
+        "en": "entries/2026-11-28-en.html",
+        "zh": "entries/2026-11-28-zh.html",
+        "ko": "entries/2026-11-28-ko.html"
+      }
+    },
+    {
       "date": "2026-11-21",
       "displayDate": {
         "en": "November 21, 2026",
