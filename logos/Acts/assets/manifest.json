@@ -22,6 +22,29 @@
   },
   "entries": [
     {
+      "date": "2026-12-05",
+      "displayDate": {
+        "en": "December 5, 2026",
+        "zh": "2026年12月5日",
+        "ko": "2026년 12월 5일"
+      },
+      "title": {
+        "en": "Acts 16:16–40 — Discerning Spirits, Joy in Prison, and the Salvation of the Philippian Jailer",
+        "zh": "使徒行传 16:16-40 — 辨别诸灵、狱中喜乐与腓立比狱卒一家得救",
+        "ko": "사도행전 16:16-40 — 영 분별, 옥중의 기쁨, 그리고 빌립보 간수 가정의 구원"
+      },
+      "excerpt": {
+        "en": "Paul silences the slave girl's spirit of divination, sings in prison, sees the jailer's household saved, and demands a public apology to protect the gospel's reputation.",
+        "zh": "保罗制止使女的占卜灵，在狱中歌唱赞美，使狱卒一家得救，并为保护福音的名声要求官长公开道歉。",
+        "ko": "바울은 여종의 점치는 영을 막고, 옥중에서 찬양하며, 간수 가정이 구원받는 것을 보고, 복음의 명예를 지키기 위해 공개 사과를 요구한다."
+      },
+      "files": {
+        "en": "entries/2026-12-05-en.html",
+        "zh": "entries/2026-12-05-zh.html",
+        "ko": "entries/2026-12-05-ko.html"
+      }
+    },
+    {
       "date": "2026-11-28",
       "displayDate": {
         "en": "November 28, 2026",
