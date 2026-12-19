@@ -22,6 +22,29 @@
   },
   "entries": [
     {
+      "date": "2026-12-19",
+      "displayDate": {
+        "en": "December 19, 2026",
+        "zh": "2026年12月19日",
+        "ko": "2026년 12월 19일"
+      },
+      "title": {
+        "en": "Acts 17:1–9 — The Suffering Messiah in Thessalonica, the Cross as a Stumbling Block, and the Cost of the Gospel",
+        "zh": "使徒行传 17:1-9 — 帖撒罗尼迦的受苦弥赛亚、十字架的绊脚石与福音的代价",
+        "ko": "사도행전 17:1-9 — 데살로니가의 고난받는 메시아, 십자가라는 걸림돌, 그리고 복음의 대가"
+      },
+      "excerpt": {
+        "en": "Paul reasons from the Scriptures that the Messiah must suffer and rise, the cross proves a stumbling block, and jealous opponents stir up a riot and accuse Paul of turning the world upside down.",
+        "zh": "保罗引经据典证明弥赛亚必须受苦并复活，十字架成为绊脚石，嫉妒的反对者煽动暴乱，指控保罗搅乱天下。",
+        "ko": "바울은 성경으로 메시아가 고난받고 부활하셔야 함을 논증하고, 십자가는 걸림돌이 되며, 시기한 반대자들이 소동을 일으켜 바울이 천하를 어지럽혔다고 고발한다."
+      },
+      "files": {
+        "en": "entries/2026-12-19-en.html",
+        "zh": "entries/2026-12-19-zh.html",
+        "ko": "entries/2026-12-19-ko.html"
+      }
+    },
+    {
       "date": "2026-12-05",
       "displayDate": {
         "en": "December 5, 2026",
