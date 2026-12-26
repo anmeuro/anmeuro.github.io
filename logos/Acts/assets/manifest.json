@@ -22,6 +22,29 @@
   },
   "entries": [
     {
+      "date": "2026-12-26",
+      "displayDate": {
+        "en": "December 26, 2026",
+        "zh": "2026年12月26日",
+        "ko": "2026년 12월 26일"
+      },
+      "title": {
+        "en": "Acts 17:10–21 — The Noble-Minded Bereans, Paul in Athens, and Revelation versus Human Wisdom",
+        "zh": "使徒行传 17:10-21 — 庇哩亚人的高尚、保罗在雅典，以及启示与人的智慧",
+        "ko": "사도행전 17:10-21 — 고상한 베뢰아 사람들, 아덴의 바울, 그리고 계시와 인간의 지혜"
+      },
+      "excerpt": {
+        "en": "The Bereans test Paul's message against Scripture, Paul faces idols and philosophers in Athens, and the group asks why revelation, not reasoning, leads to God.",
+        "zh": "庇哩亚人用圣经查验保罗的教导，保罗在雅典面对偶像与哲学家，小组探讨为何是启示而非推理使人认识神。",
+        "ko": "베뢰아 사람들은 바울의 메시지를 성경으로 검증하고, 바울은 아덴에서 우상과 철학자들을 마주하며, 모임은 왜 추론이 아니라 계시가 하나님께 이르게 하는지를 다룬다."
+      },
+      "files": {
+        "en": "entries/2026-12-26-en.html",
+        "zh": "entries/2026-12-26-zh.html",
+        "ko": "entries/2026-12-26-ko.html"
+      }
+    },
+    {
       "date": "2026-12-19",
       "displayDate": {
         "en": "December 19, 2026",
